@@ -1,0 +1,29 @@
+# Python virtual environment & cache
+backend/.venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Local SQLite database files (recreated automatically on startup)
+backend/*.db
+*.db
+
+# Node dependencies & Vite production build
+frontend/node_modules/
+node_modules/
+frontend/dist/
+
+# Environment variables & API keys
+.env
+backend/.env
+frontend/.env
+
+# Editor / OS junk
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Public form submissions
+backend/data/*.csv

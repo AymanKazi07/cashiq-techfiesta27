@@ -1,0 +1,13 @@
+{
+  "name": "cashiq-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "CashIQ Full-Stack Personal Financial Copilot (Frontend + Backend runner)",
+  "scripts": {
+    "setup": "node scripts/runner.js setup",
+    "start": "node scripts/runner.js start",
+    "dev": "node scripts/runner.js start",
+    "backend": "node scripts/runner.js backend",
+    "frontend": "node scripts/runner.js frontend"
+  }
+}
